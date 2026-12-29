@@ -1,0 +1,52 @@
+<Viewbox x:Class="InputLab.Rig" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Canvas Width="390" Height="160">
+    <Canvas.Resources>
+      <LinearGradientBrush x:Key="Shell" StartPoint="0,0" EndPoint=".25,1">
+        <GradientStop Color="#E1ECFF" Offset="0"/>
+        <GradientStop Color="#92A7C8" Offset=".52"/>
+        <GradientStop Color="#4B607D" Offset="1"/>
+      </LinearGradientBrush>
+      <LinearGradientBrush x:Key="Glass" StartPoint=".2,0" EndPoint=".65,1">
+        <GradientStop Color="#54708C" Offset="0"/>
+        <GradientStop Color="#23354D" Offset=".39"/>
+        <GradientStop Color="#0B1322" Offset=".85"/>
+        <GradientStop Color="#172B3B" Offset="1"/>
+      </LinearGradientBrush>
+      <RadialGradientBrush x:Key="Glow">
+        <GradientStop Color="#3458DAB9"/>
+        <GradientStop Color="#0058DAB9" Offset="1"/>
+      </RadialGradientBrush>
+      <ControlTemplate x:Key="Wand" TargetType="Control">
+        <Canvas>
+          <Path Fill="{StaticResource Shell}" Stroke="#A7B9D4" Data="M7 15 Q2 26 9 39 L21 82 Q24 89 33 85 Q37 83 36 75 L32 42 Q50 26 38 11 Z"/>
+          <Ellipse Width="41" Height="38" Canvas.Left="3" Fill="{StaticResource Shell}" Stroke="#DDE6F6"/>
+          <Ellipse Width="36" Height="33" Canvas.Left="6" Canvas.Top="2" Fill="{StaticResource Glass}"/>
+          <Ellipse Width="14" Height="13" Canvas.Left="21" Canvas.Top="6" Fill="#101928" Stroke="#7991AB"/>
+          <Ellipse Width="10" Height="9" Canvas.Left="23" Canvas.Top="7" Fill="#455B74"/>
+          <Ellipse Width="5" Height="5" Canvas.Left="12" Canvas.Top="14" Fill="#A6BDD2"/>
+          <Ellipse Width="5" Height="5" Canvas.Left="15" Canvas.Top="22" Fill="#A6BDD2"/>
+          <Path Stroke="#E1EDFF" Opacity=".7" Data="M11 42 L23 80"/>
+        </Canvas>
+      </ControlTemplate>
+    </Canvas.Resources>
+    <Ellipse Width="390" Height="160" Fill="{StaticResource Glow}"/>
+    <Ellipse Width="332" Height="64" Canvas.Left="29" Canvas.Top="82" Stroke="#30565D" StrokeDashArray="3,5"/>
+    <Ellipse Width="255" Height="44" Canvas.Left="67" Canvas.Top="94" Stroke="#24424D"/>
+    <Path Stroke="#406774" Data="M14 114h12 M364 114h12 M195 141v10 M195 3v7"/>
+    <Control Template="{StaticResource Wand}" Canvas.Left="21" Canvas.Top="55">
+      <Control.RenderTransform><RotateTransform Angle="-12"/></Control.RenderTransform>
+    </Control>
+    <Control Template="{StaticResource Wand}" Canvas.Left="369" Canvas.Top="55">
+      <Control.RenderTransform><TransformGroup><RotateTransform Angle="-12"/><ScaleTransform ScaleX="-1"/></TransformGroup></Control.RenderTransform>
+    </Control>
+    <Path Stroke="#748AA9" StrokeThickness="8" Fill="#101E2E" Data="M110 69 C122 0 268 0 280 69 L263 60 C250 20 140 20 127 60 Z"/>
+    <Path Stroke="#D4E1F2" StrokeThickness="2" Data="M111 52 C130 1 260 1 279 52"/>
+    <Path Fill="#091421" Data="M121 78 L128 113 Q150 134 177 122 L195 111 213 122 Q240 134 262 113 L269 78 Z"/>
+    <Path Fill="{StaticResource Shell}" Stroke="#DDEBFF" Data="M105 62 Q105 43 126 40 C153 35 237 35 264 40 Q285 43 285 62 L282 94 Q279 113 259 115 L131 115 Q111 113 108 94 Z"/>
+    <Path Fill="{StaticResource Glass}" Stroke="#9FB4D2" StrokeThickness="1.5" Data="M110 67 Q110 50 130 48 C160 45 230 45 260 48 Q280 50 280 67 L277 91 Q276 106 256 109 L134 109 Q114 106 113 91 Z"/>
+    <Path Stroke="#7994AC" Opacity=".56" Data="M120 58 Q140 45 244 51"/>
+    <Path Stroke="#C1F8F7" StrokeThickness="2.3" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M185 81 L190 74 H196 L191 81 Z M198 81 L203 74 H209 L204 81 Z"/>
+    <Path Stroke="#091320" StrokeThickness="10" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M131 65l2 25 M259 65l-2 25"/>
+    <Path Stroke="#7291AD" StrokeThickness="4" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M131 65l.1 .1 M133 90l.1 .1 M259 65l.1 .1 M257 90l.1 .1"/>
+  </Canvas>
+</Viewbox>

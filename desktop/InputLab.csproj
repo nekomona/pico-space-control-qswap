@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <StartupObject>InputLab.Program</StartupObject>
+    <AssemblyName>InputLab</AssemblyName>
+    <Product>Input Lab</Product>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+</Project>
